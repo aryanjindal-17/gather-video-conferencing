@@ -1,0 +1,43 @@
+GATHER VIDEO MEET — START HERE
+==============================
+
+1) Install Node.js 20.19+ or 22.12+.
+2) Extract this ZIP folder.
+3) Open the extracted Gather-Video-Meet folder in VS Code.
+
+START BACKEND
+-------------
+Open a terminal:
+  cd server
+  npm install
+  npm run dev
+
+Keep this terminal running. The server uses http://localhost:5000.
+
+START FRONTEND
+--------------
+Open a SECOND terminal in the main Gather-Video-Meet folder:
+  cd client
+  npm install
+  npm run dev
+
+Open the URL printed by Vite (normally http://localhost:5173).
+
+TEST WITH TWO PEOPLE
+--------------------
+- Create a room in one browser window.
+- Copy the six-character room code.
+- Join that room from another browser window or another device.
+- Allow camera and microphone access.
+- Try chat, screen sharing and the Speak Queue.
+- Use headphones when testing with two sessions on the same computer.
+
+IMPORTANT
+---------
+- This is a learning project, not production-ready meeting software.
+- The demo supports up to 6 participants using peer-to-peer mesh connections.
+- It uses a public STUN server; some networks require a TURN relay server.
+- Camera/microphone access requires localhost or HTTPS.
+- Do not claim that you built or tested features until you personally have.
+
+Read README.md, then docs/PROJECT_WALKTHROUGH.md and docs/INTERVIEW_PREP.md.

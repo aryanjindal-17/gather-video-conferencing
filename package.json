@@ -1,0 +1,13 @@
+{
+  "name": "gather-video-meet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A WebRTC and Socket.IO video meeting app with a shared speaker queue.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
